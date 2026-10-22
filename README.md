@@ -13,14 +13,14 @@ Currently, I am working in several roles across different organizations:
   - Lead AI Research Scientist    
 
 - **Sharif University of Technology**  
-  - Postgraduate Researcher - Research Data Scientist
+  - Postgraduate Researcher - Principal Applied AI Research Engineer
  
 - **PEDEC Company**  
   - Principal Data Scientist  
   - Senior Data Scientist & Senior Machine Learning Engineer  
  
 - **Sahand University of Technology**  
-  - Postgraduate Researcher - Research Data Scientist  
+  - Principal Applied AI Research Engineer 
 
 ## 🎓 Education & Achievements  
 - **Master's Degree** in Reservoir Engineering  
