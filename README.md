@@ -136,10 +136,11 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=2u84XQsA
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![three.js](https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 
 **Artificial Intelligence & Data Science**
 
-Machine learning · Deep learning · Artificial neural networks · Physics-informed & data-driven modeling · Natural language processing · Large language models & generative AI · AI agents & agentic systems · AI engineering · Data mining · Data modeling · Data analysis & visualization · Optimization algorithms
+Machine learning · Deep learning · Artificial neural networks · Physics-informed machine learning & hybrid physics–AI models · Smart proxy & surrogate modeling · Top-down reservoir modeling · Digital twins · Uncertainty quantification · Natural language processing · Large language models & generative AI · Retrieval-augmented generation (RAG) · AI agents, multi-agent systems & agentic workflows · Conversational AI & copilots · AI engineering · MLOps · Predictive analytics · Data mining · Data modeling · Data analysis & visualization · Optimization algorithms
 
 **Reservoir, Production & Drilling Engineering Software**
 
