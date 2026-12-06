@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Matin Shahin 👋</h1>
 
 <p align="center">
-<b>AI Researcher · Technology Executive · Engineer · Entrepreneur</b><br>
+<b>AI Scientist · Technology Executive · Engineer · Entrepreneur</b><br>
 Principal Applied AI Research Scientist · CEO · CTO · Chief AI Officer<br>
 Co-founder & Research Director, Geoenergy Engineering Research Lab (GERL)
 </p>
@@ -18,7 +18,7 @@ Co-founder & Research Director, Geoenergy Engineering Research Lab (GERL)
 
 ## 👤 About Me
 
-Matin is an **AI Researcher, Technology Executive, Engineer and Entrepreneur** working at the intersection of artificial intelligence, scientific research, engineering and innovation. He serves in research, executive and technical leadership roles, including **Principal Applied AI Research Scientist, CEO, CTO, Chief AI Officer / Head of AI, Principal AI Engineer** and **Senior Machine Learning Engineer**.
+Matin is an **AI Scientist, Technology Executive, Engineer and Entrepreneur** working at the intersection of artificial intelligence, scientific research, engineering and innovation. He serves in research, executive and technical leadership roles, including **Principal Applied AI Research Scientist, CEO, CTO, Chief AI Officer / Head of AI, Principal AI Engineer** and **Senior Machine Learning Engineer**.
 
 His work combines advanced AI/ML research with engineering applications and technology development. He is passionate about developing novel **data-driven and physics-informed solutions**, conducting high-impact research, and translating scientific ideas into practical technologies. His interests span academic research, industrial R&D, AI strategy, technical leadership, entrepreneurship, mentoring and multidisciplinary collaboration.
 
