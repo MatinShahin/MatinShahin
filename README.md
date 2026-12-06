@@ -48,21 +48,21 @@ His work combines advanced AI/ML research with engineering applications and tech
 
 > Led a team of data scientists and machine-learning engineers delivering AI for drilling optimization, production optimization and reservoir engineering; built AI models for rate-of-penetration (ROP) optimization and drill-bit selection.
 
-**Sharif University of Technology**
+**Sharif University of Technology** · *Aug 2023 – Dec 2026*
 - Postgraduate Researcher, Principal Applied AI Research Engineer
 
-> Research project *Application of Artificial Intelligence and Data Science in Hydrogen and CO₂ Geo-Storage*; developed software for petroleum-industry applications.
+> Led the research project *Application of Artificial Intelligence and Data Science in Hydrogen and CO₂ Geo-Storage*, and developed AI-based software tools for petroleum-industry applications.
 
-**PEDEC Company**
+**PEDEC Company** · *Feb 2023 – 2026*
 - Principal Data Scientist
 - Senior Data Scientist & Senior Machine Learning Engineer
 
-> Developed machine-learning algorithms for well placement and production optimization in a West Karoun oil field; instructor in Python, MATLAB, artificial intelligence and data science.
+> Developed machine-learning models for optimal well placement and production optimization in a West Karoun oil field, and delivered in-house training courses for the company's engineers in Python, MATLAB, artificial intelligence and data science.
 
 **Sahand University of Technology** · *Jun 2022 – Aug 2023*
 - Principal Applied AI Research Engineer
 
-> Applied AI to enhanced oil recovery, production optimization and field development, and to the energy transition and energy storage.
+> Applied artificial intelligence to enhanced oil recovery, production optimization and field development, as well as to energy-transition and energy-storage research.
 
 **Research Institute of Petroleum Industry (RIPI)** · *Mar 2023 – Mar 2024*
 - Petroleum & AI/ML Engineer
@@ -77,17 +77,17 @@ His work combines advanced AI/ML research with engineering applications and tech
 **World Petroleum Council** · *Mar 2020 – Aug 2022*
 - Petroleum Engineer
 
-> Member of the survey and writing fellowship teams; prepared technical surveys for the oil and gas industry.
+> Member of the WPC survey and writing fellowship teams, preparing technical surveys and reports on the global oil and gas industry.
 
 **Iran Federation of Oil Industry** · *Aug 2020 – Aug 2021*
 - Reservoir Data Engineer
 
-> Built databases for onshore and offshore oil and gas fields, covering data gathering, curation and management.
+> Built and managed databases of onshore and offshore oil and gas fields, from data gathering to curation and quality control.
 
 **Iranian Offshore Oil Company** · *Sep – Oct 2019*
 - Drilling Engineering Intern
 
-> Directional drilling with Landmark software; technical reports for the drilling engineering department.
+> Worked on directional-drilling design in Landmark software and wrote technical reports for the drilling engineering department.
 
 ## 🎓 Education & Teaching
 
@@ -105,12 +105,14 @@ His work combines advanced AI/ML research with engineering applications and tech
 
 ## 📚 Selected Publications
 
-- Molaei, A.H., **Shahin, M.**, & Simjoo, M. (2026). Pore-scale insights into salinity-driven foam stability and conformance control in heterogeneous porous media. ***Scientific Reports***, 16, 3725. [doi:10.1038/s41598-025-33771-4](https://doi.org/10.1038/s41598-025-33771-4)
-- **Shahin, M.**, & Simjoo, M. (2025). Potential applications of innovative AI-based tools in hydrogen energy development: Leveraging large language model technologies. ***International Journal of Hydrogen Energy***, 102, 918–936. [doi:10.1016/j.ijhydene.2025.01.066](https://doi.org/10.1016/j.ijhydene.2025.01.066)
-- Ojaghi, H., **Shahin, M.**, Simjoo, M., & Chahardowli, M. (2025). Repurposing abandoned oil and gas wells for geothermal energy extraction: A review of concepts, challenges, and opportunities. ***Applied Energy***, 401, 126816. [doi:10.1016/j.apenergy.2025.126816](https://doi.org/10.1016/j.apenergy.2025.126816)
-- Kouhi, M.M., Kahzadvand, K., **Shahin, M.**, & Shafiei, A. (2025). New connectionist tools for prediction of CO₂ diffusion coefficient in brine at high pressure and temperature: Implications for CO₂ sequestration in deep saline aquifers. ***Fuel***, 384, 134000. [doi:10.1016/j.fuel.2024.134000](https://doi.org/10.1016/j.fuel.2024.134000)
+- Molaei, A.H., **Shahin, M.**, & Simjoo, M. (2026). Pore-scale insights into salinity-driven foam stability and conformance control in heterogeneous porous media. ***Scientific Reports*** (IF 4.9), 16, 3725. [doi:10.1038/s41598-025-33771-4](https://doi.org/10.1038/s41598-025-33771-4)
+- **Shahin, M.**, & Simjoo, M. (2025). Potential applications of innovative AI-based tools in hydrogen energy development: Leveraging large language model technologies. ***International Journal of Hydrogen Energy*** (IF 9.2), 102, 918–936. [doi:10.1016/j.ijhydene.2025.01.066](https://doi.org/10.1016/j.ijhydene.2025.01.066)
+- Ojaghi, H., **Shahin, M.**, Simjoo, M., & Chahardowli, M. (2025). Repurposing abandoned oil and gas wells for geothermal energy extraction: A review of concepts, challenges, and opportunities. ***Applied Energy*** (IF 12.2), 401, 126816. [doi:10.1016/j.apenergy.2025.126816](https://doi.org/10.1016/j.apenergy.2025.126816)
+- Kouhi, M.M., Kahzadvand, K., **Shahin, M.**, & Shafiei, A. (2025). New connectionist tools for prediction of CO₂ diffusion coefficient in brine at high pressure and temperature: Implications for CO₂ sequestration in deep saline aquifers. ***Fuel*** (IF 7.8), 384, 134000. [doi:10.1016/j.fuel.2024.134000](https://doi.org/10.1016/j.fuel.2024.134000)
 - **Shahin, M.**, & Simjoo, M. (2025). Underground hydrogen storage: An essential step to achieving net-zero carbon goals. ***Petroleum Research***. [doi:10.22078/pr.2024.5447.3423](https://doi.org/10.22078/pr.2024.5447.3423)
 - Ojaghi, H., **Shahin, M.**, Simjoo, M., & Chahardowli, M. (2025). Review of the technical and economic aspects of extracting geothermal energy using abandoned oil and gas wells. ***Journal of Renewable and New Energy***.
+
+<sub>IF = Journal Impact Factor (Clarivate Journal Citation Reports, 2025 data released June 2026).</sub>
 
 Full list on [Google Scholar](https://scholar.google.com/citations?user=2u84XQsAAAAJ&hl=en).
 
@@ -136,7 +138,7 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=2u84XQsA
 
 **Artificial Intelligence & Data Science**
 
-Machine learning · Deep learning · Artificial neural networks · Physics-informed & data-driven modeling · Natural language processing · Large language models & generative AI · Prompt engineering · Data mining · Data modeling · Data analysis & visualization · Optimization algorithms
+Machine learning · Deep learning · Artificial neural networks · Physics-informed & data-driven modeling · Natural language processing · Large language models & generative AI · AI agents & agentic systems · AI engineering · Data mining · Data modeling · Data analysis & visualization · Optimization algorithms
 
 **Reservoir, Production & Drilling Engineering Software**
 
