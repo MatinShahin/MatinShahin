@@ -182,18 +182,12 @@ Selected as an **Elite and Talented Student** · **Top Student** in Petroleum Re
 
 ## 📚 Selected Publications
 
-**Journal articles**
 - **Shahin, M.**, & Simjoo, M. (2025). Potential applications of innovative AI-based tools in hydrogen energy development: Leveraging large language model technologies. ***International Journal of Hydrogen Energy*** (IF 9.2), 102, 918–936. [doi:10.1016/j.ijhydene.2025.01.066](https://doi.org/10.1016/j.ijhydene.2025.01.066)
 - Ojaghi, H., **Shahin, M.**, Simjoo, M., & Chahardowli, M. (2025). Repurposing abandoned oil and gas wells for geothermal energy extraction: A review of concepts, challenges, and opportunities. ***Applied Energy*** (IF 12.2), 401, 126816. [doi:10.1016/j.apenergy.2025.126816](https://doi.org/10.1016/j.apenergy.2025.126816)
 - Kouhi, M.M., Kahzadvand, K., **Shahin, M.**, & Shafiei, A. (2025). New connectionist tools for prediction of CO₂ diffusion coefficient in brine at high pressure and temperature: Implications for CO₂ sequestration in deep saline aquifers. ***Fuel*** (IF 7.8), 384, 134000. [doi:10.1016/j.fuel.2024.134000](https://doi.org/10.1016/j.fuel.2024.134000)
 - Molaei, A.H., **Shahin, M.**, & Simjoo, M. (2025). Pore-scale insights into salinity-driven foam stability and conformance control in heterogeneous porous media. ***Scientific Reports*** (IF 4.9), 16, 3725. [doi:10.1038/s41598-025-33771-4](https://doi.org/10.1038/s41598-025-33771-4)
 - **Shahin, M.**, & Simjoo, M. (2025). Underground hydrogen storage: An essential step to achieving net-zero carbon goals. ***Petroleum Research***. [doi:10.22078/pr.2024.5447.3423](https://doi.org/10.22078/pr.2024.5447.3423)
 - Ojaghi, H., **Shahin, M.**, Simjoo, M., & Chahardowli, M. (2025). Review of the technical and economic aspects of extracting geothermal energy using abandoned oil and gas wells. ***Journal of Renewable and New Energy***.
-
-**Recent conference papers (2026)**, 2nd Iran InterPore Chapter Conference on Porous Media
-- **Shahin, M.**, & Simjoo, M. An open-source Subsurface Storage RiskScore (SSR) platform: A unified framework for comparative risk and uncertainty assessment of underground hydrogen and carbon dioxide storage.
-- Tabrizipour, B., Zeighami, A., **Shahin, M.**, & Rostami, K. Physics-informed graph learning for predicting CO₂ phase configuration and relative permeability in digital rock pore networks.
-- Majd Teymouri, H., **Shahin, M.**, Khosravi, R., & Simjoo, M. Data-driven and interpretable modeling of interfacial tension in hydrogen/cushion gas–brine systems for underground hydrogen storage.
 
 <sub>IF = Journal Impact Factor (Clarivate Journal Citation Reports, 2025 data released June 2026).</sub>
 
