@@ -6,7 +6,7 @@ Artificial intelligence for geo-energy and the energy transition
 </p>
 
 <p align="center">
-<a href="https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:physics_ai"><img alt="Physics + AI" src="https://img.shields.io/badge/Physics%20%2B%20AI-central%20theme-2DD4BF?style=for-the-badge&logo=atom&logoColor=white"></a>
+<img alt="Physics + AI" src="https://img.shields.io/badge/Physics%20%2B%20AI-central%20theme-2DD4BF?style=for-the-badge&logo=atom&logoColor=white">
 </p>
 
 <p align="center">
