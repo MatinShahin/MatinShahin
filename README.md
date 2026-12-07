@@ -154,7 +154,7 @@ Selected as an **Elite and Talented Student** · **Top Student** in Petroleum Re
 - *AI in Oil & Gas, Parts I and II* · National Iranian Oil Company (NIOC) · *Jan – Feb 2025*
 - *AI in Oil & Gas, Part I* · PEDEC Company · *Dec 2024*
 - *Artificial Intelligence and Prompt Engineering* · Iran Khodro · *Jul 2026*
-- *Artificial Intelligence and Prompt Engineering* · Sepas Holding (bimeh.com) · *Apr – May 2026*
+- *Artificial Intelligence and Prompt Engineering* · Sepas Holding (Bimeh.com) · *Apr – May 2026*
 - Guest lecture: *Artificial Intelligence for Enhanced Oil Recovery*, from AI fundamentals to smart proxy modeling with CMG · *Nov 2026*
 
 **Teaching Assistant**
@@ -165,7 +165,7 @@ Selected as an **Elite and Talented Student** · **Top Student** in Petroleum Re
 ## 🔬 Work & Research Areas
 
 | AI & Digital | Reservoir & Subsurface Engineering | Energy Transition & Geoscience |
-|---|---|---|
+|:---:|:---:|:---:|
 | **Physics + AI** | Reservoir engineering | Carbon capture & storage |
 | AI in geo-energy engineering | Reservoir simulation | Underground hydrogen storage |
 | Machine learning & deep learning | Data-driven reservoir modeling | Energy storage |
