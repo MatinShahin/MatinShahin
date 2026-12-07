@@ -38,9 +38,9 @@ He is passionate about developing novel data-driven and physics-informed solutio
 ## 🏆 Highlights
 
 - 🥇 **World Rank First:** Winner of the **WPC Energy Excellence Awards 2026** (25th WPC Energy Congress, Riyadh, Saudi Arabia), *Technological Development*, for **"From Data to Value: AI-Driven Well Performance and Well Placement Optimization: A Case Study in a Giant Carbonate Oil Field in the Middle East"**.
-- 🏅 Winner of the **Digital Oil Field Competition** organized by NIOC.
-- 🏅 Winner of the **Oil and Gas Well Rehabilitation Competition** organized by NIOC.
-- 🏅 Winner of the **Data-Driven Reservoir Modeling Competition** organized by NIOC.
+- 🏅 Winner of the **Digital Oil Field Competition** organized by NIOC and NISOC.
+- 🏅 Winner of the **Oil and Gas Well Rehabilitation Competition** organized by NISOC.
+- 🏅 Winner of the **Data-Driven Reservoir Modeling Competition** organized by NIOC and NISOC.
 - 🎤 Invited talk at **Energy China Forum 2026** (Shanghai) on AI-driven production forecasting and well placement optimization.
 - 🎓 Selected as an **Elite and Talented Student**; **Top Student** in Petroleum Reservoir Engineering; **Ranked First** in Petroleum Drilling Engineering.
 
