@@ -164,7 +164,7 @@ Selected as an **Elite and Talented Student** · **Top Student** in Petroleum Re
 
 ## 🔬 Work & Research Areas
 
-| AI & Digital | Reservoir & Subsurface Engineering | Energy Transition & Geoscience |
+| AI & ML | Reservoir & Subsurface Engineering | Energy Transition & Geoscience |
 |:---:|:---:|:---:|
 | **Physics + AI** | Reservoir engineering | Carbon capture & storage |
 | AI in geo-energy engineering | Reservoir simulation | Underground hydrogen storage |
